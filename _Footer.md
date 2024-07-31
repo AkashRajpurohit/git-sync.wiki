@@ -1,1 +1,0 @@
-![](https://visitor-badge.laobi.icu/badge?page_id=@akashrajpurohit~git-sync~wiki-home.visitor-badge&style=flat-square)

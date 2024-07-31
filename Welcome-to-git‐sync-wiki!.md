@@ -1,5 +1,3 @@
-# Welcome to git-sync wiki!
-
 ## Get started
 
 - [Installation](https://github.com/AkashRajpurohit/git-sync/wiki/Installation)

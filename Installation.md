@@ -1,0 +1,52 @@
+## Installation
+
+### Download Pre-built Binaries
+
+The simplest way is to install the pre-built binaries which are available for various platforms. You can download the latest release from the [Releases](https://github.com/AkashRajpurohit/git-sync/releases) page.
+
+### Using `go get`
+
+#### Prerequisites
+
+- [Go](https://golang.org/doc/install) (version 1.22 or later)
+- [Git](https://git-scm.com/downloads)
+
+```bash
+go get github.com/AkashRajpurohit/git-sync
+```
+
+### Build from source
+
+```bash
+git clone https://github.com/AkashRajpurohit/git-sync.git
+cd git-sync
+go install
+go build
+```
+
+### With Docker
+
+> The docker images are available on GitHub package registry and can be found here: https://github.com/AkashRajpurohit/git-sync/pkgs/container/git-sync
+
+```bash
+docker run --rm \
+  --name=git-sync \
+  -v ~/.config/git-sync/config.yaml:/git-sync/config.yaml \
+  -v ~/git-backups:/backups \
+  ghcr.io/akashrajpurohit/git-sync:latest
+```
+
+Or you can use the `docker-compose.yml` file to run the container.
+
+```yaml
+services:
+  git-sync:
+    image: ghcr.io/akashrajpurohit/git-sync:latest
+    volumes:
+      - ~/.config/git-sync/config.yaml:/git-sync/config.yaml
+      - ~/git-backups:/backups
+```
+
+```bash
+docker-compose up
+```

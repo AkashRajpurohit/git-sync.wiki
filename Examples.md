@@ -156,3 +156,20 @@ server:
   domain: github.com
   protocol: https
 ```
+
+## Backup from GitLab
+
+```yaml
+username: your-gitlab-username
+token: your-personal-access-token
+include_repos: []
+exclude_repos: []
+include_orgs: []
+exclude_orgs: []
+backup_dir: /path/to/backup
+include_forks: false
+platform: gitlab
+server:
+  domain: gitlab.com
+  protocol: https
+```

@@ -1,0 +1,158 @@
+Here are some dry run examples for different configurations:
+
+## Include all repositories that I own (even forks)
+
+```yaml
+username: your-github-username
+token: your-personal-access-token
+include_repos: []
+exclude_repos: []
+include_orgs: []
+exclude_orgs: []
+backup_dir: /path/to/backup
+include_forks: true
+platform: github
+server:
+  domain: github.com
+  protocol: https
+```
+
+## Include all repositories that I own excluding forks
+
+```yaml
+username: your-github-username
+token: your-personal-access-token
+include_repos: []
+exclude_repos: []
+include_orgs: []
+exclude_orgs: []
+backup_dir: /path/to/backup
+include_forks: false
+platform: github
+server:
+  domain: github.com
+  protocol: https
+```
+
+## Include all repositories that I own excluding forks and some repositories
+
+```yaml
+username: your-github-username
+token: your-personal-access-token
+include_repos: []
+exclude_repos: ["repo1", "repo2"]
+include_orgs: []
+exclude_orgs: []
+backup_dir: /path/to/backup
+include_forks: false
+platform: github
+server:
+  domain: github.com
+  protocol: https
+```
+
+## Include only specific repositories
+
+```yaml
+username: your-github-username
+token: your-personal-access-token
+include_repos: ["repo1"]
+exclude_repos: []
+include_orgs: []
+exclude_orgs: []
+backup_dir: /path/to/backup
+include_forks: false
+platform: github
+server:
+  domain: github.com
+  protocol: https
+```
+
+> **NOTE:** In the above example if you passed `exclude_repos` as well then it will be ignored since you have passed `include_repos`. So an example like below will still have the same effect as above and only "repo1" will be backed up.
+
+```yaml
+username: your-github-username
+token: your-personal-access-token
+include_repos: ["repo1"]
+exclude_repos: ["repo2", "repo3"]
+include_orgs: []
+exclude_orgs: []
+backup_dir: /path/to/backup
+include_forks: false
+platform: github
+server:
+  domain: github.com
+  protocol: https
+```
+
+## Include / Exclude repositories only from specific organizations
+
+```yaml
+username: your-github-username
+token: your-personal-access-token
+include_repos: []
+exclude_repos: []
+include_orgs: ["org1", "org2"]
+exclude_orgs: []
+backup_dir: /path/to/backup
+include_forks: false
+platform: github
+server:
+  domain: github.com
+  protocol: https
+```
+
+Similarly, you can exclude repositories from specific organizations:
+
+```yaml
+username: your-github-username
+token: your-personal-access-token
+include_repos: []
+exclude_repos: []
+include_orgs: []
+exclude_orgs: ["org1", "org2"]
+backup_dir: /path/to/backup
+include_forks: false
+platform: github
+server:
+  domain: github.com
+  protocol: https
+```
+
+> **NOTE:** When you are using `exclude_orgs` option, it means that all _organization_ repositories from the organizations mentioned in the list will be excluded from the backup. If you want to exclude only specific repositories from the organizations then you can use `exclude_repos` option.
+
+## Include / Exclude repositories using glob patterns
+
+To include all repos which start with `repo`, you can use the following configuration:
+
+```yaml
+username: your-github-username
+token: your-personal-access-token
+include_repos: ["repo*"]
+exclude_repos: []
+include_orgs: []
+exclude_orgs: []
+backup_dir: /path/to/backup
+include_forks: false
+platform: github
+server:
+  domain: github.com
+  protocol: https
+```
+
+Same way, you can exclude all repos which start with `repo`:
+
+```yaml
+username: your-github-username
+token: your-personal-access-token
+include_repos: []
+exclude_repos: ["repo*"]
+include_orgs: []
+exclude_orgs: []
+backup_dir: /path/to/backup
+include_forks: false
+platform: github
+server:
+  domain: github.com
+  protocol: https
+```

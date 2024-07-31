@@ -1,12 +1,10 @@
-## Installation
-
-### Download Pre-built Binaries
+## Download Pre-built Binaries
 
 The simplest way is to install the pre-built binaries which are available for various platforms. You can download the latest release from the [Releases](https://github.com/AkashRajpurohit/git-sync/releases) page.
 
-### Using `go get`
+## Using `go get`
 
-#### Prerequisites
+### Prerequisites
 
 - [Go](https://golang.org/doc/install) (version 1.22 or later)
 - [Git](https://git-scm.com/downloads)
@@ -15,7 +13,7 @@ The simplest way is to install the pre-built binaries which are available for va
 go get github.com/AkashRajpurohit/git-sync
 ```
 
-### Build from source
+## Build from source
 
 ```bash
 git clone https://github.com/AkashRajpurohit/git-sync.git
@@ -24,7 +22,7 @@ go install
 go build
 ```
 
-### With Docker
+## With Docker
 
 > The docker images are available on GitHub package registry and can be found here: https://github.com/AkashRajpurohit/git-sync/pkgs/container/git-sync
 

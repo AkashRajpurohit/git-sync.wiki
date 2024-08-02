@@ -2,9 +2,13 @@
 
 You can create a new personal access token by following the steps mentioned here: [Creating a personal access token](https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/managing-your-personal-access-tokens#creating-a-fine-grained-personal-access-token). If you don't want to rotate the tokens after expiry, select the `(Classic)` option while creating the token and set expiration to `Never`.
 
+More details can be found here: https://github.com/AkashRajpurohit/git-sync/wiki/Generating-Credentials#github
+
 ## How do I create a GitLab personal access token?
 
 Follow the guide mentioned here: [Creating a personal access token](https://docs.gitlab.com/ee/user/profile/personal_access_tokens.html). And ensure that the access token have required read permissions in order to fetch your public/private projects.
+
+More details can be found here: https://github.com/AkashRajpurohit/git-sync/wiki/Generating-Credentials#gitlab
 
 ## How do I restore from the backups?
 

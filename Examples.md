@@ -1,6 +1,6 @@
-Here are some dry run examples for different configurations:
+## Basic Configurations
 
-## Include all repositories that I own (even forks)
+### GitHub
 
 ```yaml
 username: your-github-username
@@ -17,7 +17,63 @@ server:
   protocol: https
 ```
 
-## Include all repositories that I own excluding forks
+### GitLab
+
+```yaml
+username: your-gitlab-username
+token: your-personal-access-token
+include_repos: []
+exclude_repos: []
+include_orgs: []
+exclude_orgs: []
+backup_dir: /path/to/backup
+include_forks: false
+platform: gitlab
+server:
+  domain: gitlab.com
+  protocol: https
+```
+
+### BitBucket
+
+```yaml
+username: your-bitbucket-username
+token: your-app-password
+workspace: you-bitbucker-workspace
+include_repos: []
+exclude_repos: []
+include_orgs: []
+exclude_orgs: []
+backup_dir: /path/to/backup
+include_forks: false
+platform: bitbucket
+server:
+  domain: bitbucket.org
+  protocol: https
+```
+
+> **NOTE:** For BitBucket you need to also add the `workspace` key which is not required for GitHub or GitLab
+
+## Example configurations for different use-cases
+
+### Include all repositories that I own (even forks)
+
+```yaml
+username: your-github-username
+token: your-personal-access-token
+include_repos: []
+exclude_repos: []
+include_orgs: []
+exclude_orgs: []
+backup_dir: /path/to/backup
+include_forks: true
+platform: github
+server:
+  domain: github.com
+  protocol: https
+```
+
+### Include all repositories that I own excluding forks
 
 ```yaml
 username: your-github-username
@@ -34,7 +90,7 @@ server:
   protocol: https
 ```
 
-## Include all repositories that I own excluding forks and some repositories
+### Include all repositories that I own excluding forks and some repositories
 
 ```yaml
 username: your-github-username
@@ -51,7 +107,7 @@ server:
   protocol: https
 ```
 
-## Include only specific repositories
+### Include only specific repositories
 
 ```yaml
 username: your-github-username
@@ -85,7 +141,7 @@ server:
   protocol: https
 ```
 
-## Include / Exclude repositories only from specific organizations
+### Include / Exclude repositories only from specific organizations
 
 ```yaml
 username: your-github-username
@@ -121,7 +177,7 @@ server:
 
 > **NOTE:** When you are using `exclude_orgs` option, it means that all _organization_ repositories from the organizations mentioned in the list will be excluded from the backup. If you want to exclude only specific repositories from the organizations then you can use `exclude_repos` option.
 
-## Include / Exclude repositories using glob patterns
+### Include / Exclude repositories using glob patterns
 
 To include all repos which start with `repo`, you can use the following configuration:
 
@@ -154,22 +210,5 @@ include_forks: false
 platform: github
 server:
   domain: github.com
-  protocol: https
-```
-
-## Backup from GitLab
-
-```yaml
-username: your-gitlab-username
-token: your-personal-access-token
-include_repos: []
-exclude_repos: []
-include_orgs: []
-exclude_orgs: []
-backup_dir: /path/to/backup
-include_forks: false
-platform: gitlab
-server:
-  domain: gitlab.com
   protocol: https
 ```

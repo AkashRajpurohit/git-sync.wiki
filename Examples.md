@@ -56,6 +56,24 @@ server:
 
 ## Example configurations for different use-cases
 
+### Run the git-sync with cron
+
+```yaml
+username: your-github-username
+token: your-personal-access-token
+include_repos: []
+exclude_repos: []
+include_orgs: []
+exclude_orgs: []
+backup_dir: /path/to/backup
+include_forks: true
+cron: * * * * *
+platform: github
+server:
+  domain: github.com
+  protocol: https
+```
+
 ### Include all repositories that I own (even forks)
 
 ```yaml

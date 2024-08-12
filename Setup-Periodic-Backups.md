@@ -1,6 +1,6 @@
 There are mainly two ways to set up periodic backups for git-sync:
 1. Use the `--cron` flag or the `cron` option in the config file to set up git-sync in cron mode.
-2. Use the default flags and set up cronjobs yourself on your system yourself.
+2. Use the default flags and set up cronjobs yourself on your system.
 
 ## Using `--cron` or `cron` option
 

@@ -44,6 +44,14 @@ You can specify the backup directory using the `--backup-dir` flag. For example:
 git-sync --backup-dir /path/to/backup
 ```
 
+### Setup Cron
+
+Since v0.7.0, you can now setup cron job directly from the CLI tool instead of maintaining a cron job yourself. To do so, use the `--cron` flag and pass a [valid cron expression](https://pkg.go.dev/github.com/robfig/cron#hdr-CRON_Expression_Format).
+
+```bash
+git-sync --cron "0 0 * * *"
+```
+
 ### Log level
 
 You can specify the log level using the `--log-level` flag. For example:

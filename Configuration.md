@@ -18,6 +18,7 @@ username: <username>
 
 # Server settings
 backup_dir: /path/to/backup
+cron: * * * * * # run every 24 hours at 00:00
 platform: github
 server:
   domain: github.com
@@ -34,8 +35,13 @@ server:
 | `exclude_orgs`  | A list of orgs to exclude from the backup. If set then all organization repositories except these orgs will be backed up.                                                                                                                                           |
 | `backup_dir`    | The directory where the repositories will be backed up. Default is `~/git-backups`.                                                                                                                                                                                 |
 | `include_forks` | If set to `true`, forks of the user's repositories will also be backed up. Default is `false`.                                                                                                                                                                      |
-| `platform`      | The platform to use for syncing repositories. Currently, it supports `github`, `gitlab` and `bitbucket`.                                                                                                                                                                                     |
-| `server`        | The server settings. This includes the `domain` and the `protocol` which is `http` or `https`                                                                                                                                                                         |
+| `cron`          | The cron expression to run the sync job periodically.                                                                                                                                                                                                               |
+| `platform`      | The platform to use for syncing repositories. Currently, it supports `github`, `gitlab` and `bitbucket`.                                                                                                                                                            |
+| `server`        | The server settings. This includes the `domain` and the `protocol` which is `http` or `https`                                                                                                                                                                       |
+
+> Note: The `include_repos`, `exclude_repos`, `include_orgs` and `exclude_orgs` fields accept repository/organization name as well as glob patterns. The patterns supported are those defined by [filepath.Match](https://pkg.go.dev/path/filepath#Match).
+
+Here are [some examples](https://github.com/AkashRajpurohit/git-sync/wiki/Examples) you can see for different configurations
 
 > Note: The `include_repos`, `exclude_repos`, `include_orgs` and `exclude_orgs` fields accept repository/organization name as well as glob patterns. The patterns supported are those defined by [filepath.Match](https://pkg.go.dev/path/filepath#Match).
 

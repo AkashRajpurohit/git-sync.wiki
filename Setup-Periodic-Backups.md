@@ -1,3 +1,13 @@
+There are mainly two ways to set up periodic backups for git-sync:
+1. Use the `--cron` flag or the `cron` option in the config file to set up git-sync in cron mode.
+2. Use the default flags and set up cronjobs yourself on your system yourself.
+
+## Using `--cron` or `cron` option
+
+With the [0.7.0 release](https://github.com/AkashRajpurohit/git-sync/releases/tag/v0.7.0), we now have a dedicated option to run git-sync in cron mode. All you need to do is to add the [`cron` option in your config file](https://github.com/AkashRajpurohit/git-sync/wiki/Configuration) or use the [`--cron` flag](https://github.com/AkashRajpurohit/git-sync/wiki/Commands-and-Flags#setup-cron).
+
+## Setup cronjobs yourself
+
 ### Unix-based Systems
 
 You can set up periodic backups using [cron jobs or systemD timers](https://akashrajpurohit.com/blog/systemd-timers-vs-cron-jobs/?ref=git-sync). For example, to back up your repositories every day at 12:00 AM, you can add the following cron job:

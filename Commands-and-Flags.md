@@ -46,7 +46,7 @@ git-sync --backup-dir /path/to/backup
 
 ### Setup Cron
 
-Since v0.7.0, you can now setup cron job directly from the CLI tool instead of maintaining a cron job yourself. To do so, use the `--cron` flag and pass a [valid cron expression](https://pkg.go.dev/github.com/robfig/cron#hdr-CRON_Expression_Format).
+Since [v0.7.0](https://github.com/AkashRajpurohit/git-sync/releases/tag/v0.7.0), you can now setup cron job directly from the CLI tool instead of maintaining a cron job yourself. To do so, use the `--cron` flag and pass a [valid cron expression](https://pkg.go.dev/github.com/robfig/cron#hdr-CRON_Expression_Format).
 
 ```bash
 git-sync --cron "0 0 * * *"

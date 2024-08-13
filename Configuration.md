@@ -18,7 +18,7 @@ username: <username>
 
 # Server settings
 backup_dir: /path/to/backup
-cron: * * * * * # run every 24 hours at 00:00
+cron: 0 0 * * * # run every 24 hours at 00:00
 platform: github
 server:
   domain: github.com

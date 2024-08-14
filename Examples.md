@@ -5,12 +5,13 @@
 ```yaml
 username: your-github-username
 token: your-personal-access-token
+include_wiki: true
 include_repos: []
 exclude_repos: []
 include_orgs: []
 exclude_orgs: []
 backup_dir: /path/to/backup
-include_forks: true
+include_forks: false
 platform: github
 server:
   domain: github.com
@@ -22,6 +23,7 @@ server:
 ```yaml
 username: your-gitlab-username
 token: your-personal-access-token
+include_wiki: true
 include_repos: []
 exclude_repos: []
 include_orgs: []
@@ -40,6 +42,7 @@ server:
 username: your-bitbucket-username
 token: your-app-password
 workspace: you-bitbucker-workspace
+include_wiki: true
 include_repos: []
 exclude_repos: []
 include_orgs: []
@@ -61,12 +64,13 @@ server:
 ```yaml
 username: your-github-username
 token: your-personal-access-token
+include_wiki: true
 include_repos: []
 exclude_repos: []
 include_orgs: []
 exclude_orgs: []
 backup_dir: /path/to/backup
-include_forks: true
+include_forks: false
 cron: * * * * *
 platform: github
 server:
@@ -79,6 +83,7 @@ server:
 ```yaml
 username: your-github-username
 token: your-personal-access-token
+include_wiki: true
 include_repos: []
 exclude_repos: []
 include_orgs: []
@@ -96,6 +101,7 @@ server:
 ```yaml
 username: your-github-username
 token: your-personal-access-token
+include_wiki: true
 include_repos: []
 exclude_repos: []
 include_orgs: []
@@ -113,6 +119,7 @@ server:
 ```yaml
 username: your-github-username
 token: your-personal-access-token
+include_wiki: true
 include_repos: []
 exclude_repos: ["repo1", "repo2"]
 include_orgs: []
@@ -130,6 +137,7 @@ server:
 ```yaml
 username: your-github-username
 token: your-personal-access-token
+include_wiki: true
 include_repos: ["repo1"]
 exclude_repos: []
 include_orgs: []
@@ -147,6 +155,7 @@ server:
 ```yaml
 username: your-github-username
 token: your-personal-access-token
+include_wiki: true
 include_repos: ["repo1"]
 exclude_repos: ["repo2", "repo3"]
 include_orgs: []
@@ -164,6 +173,7 @@ server:
 ```yaml
 username: your-github-username
 token: your-personal-access-token
+include_wiki: true
 include_repos: []
 exclude_repos: []
 include_orgs: ["org1", "org2"]
@@ -181,6 +191,7 @@ Similarly, you can exclude repositories from specific organizations:
 ```yaml
 username: your-github-username
 token: your-personal-access-token
+include_wiki: true
 include_repos: []
 exclude_repos: []
 include_orgs: []
@@ -202,6 +213,7 @@ To include all repos which start with `repo`, you can use the following configur
 ```yaml
 username: your-github-username
 token: your-personal-access-token
+include_wiki: true
 include_repos: ["repo*"]
 exclude_repos: []
 include_orgs: []
@@ -219,6 +231,7 @@ Same way, you can exclude all repos which start with `repo`:
 ```yaml
 username: your-github-username
 token: your-personal-access-token
+include_wiki: true
 include_repos: []
 exclude_repos: ["repo*"]
 include_orgs: []

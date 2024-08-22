@@ -60,4 +60,4 @@ You can specify the log level using the `--log-level` flag. For example:
 git-sync --log-level=debug
 ```
 
-Default log level is `info`.
+Default log level is `info`. Available log levels are `debug`, `info`, `warn`, `error` and `fatal`.

@@ -35,7 +35,7 @@ PUID: `$(id -u)`
 > For default user, it should normally be `1000` for both user id and group id.
 
 ```bash
-docker run --rm \
+docker run \
   --name=git-sync \
   -e PUID=1000 \
   -e PGID=1000 \

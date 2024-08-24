@@ -26,6 +26,14 @@ go build
 
 > The docker images are available on GitHub package registry and can be found here: https://github.com/AkashRajpurohit/git-sync/pkgs/container/git-sync
 
+For finding the `PGID` and `PUID` values, you can use these commands:
+
+PGID: `$(id -g)`
+
+PUID: `$(id -u)`
+
+> For default user, it should normally be `1000` for both user id and group id.
+
 ```bash
 docker run --rm \
   --name=git-sync \

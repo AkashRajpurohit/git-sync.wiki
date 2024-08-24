@@ -29,6 +29,8 @@ go build
 ```bash
 docker run --rm \
   --name=git-sync \
+  -e PUID=1000 \
+  -e PGID=1000 \
   -v ~/.config/git-sync/config.yaml:/git-sync/config.yaml \
   -v ~/git-backups:/backups \
   ghcr.io/akashrajpurohit/git-sync:latest
@@ -43,6 +45,9 @@ services:
     volumes:
       - ~/.config/git-sync/config.yaml:/git-sync/config.yaml
       - ~/git-backups:/backups
+    environment:
+      - PUID=1000
+      - PGID=1000
     restart: unless-stopped
 ```
 

@@ -24,7 +24,7 @@ go build
 
 ## With Docker
 
-> The docker images are available on GitHub package registry and can be found here: https://github.com/AkashRajpurohit/git-sync/pkgs/container/git-sync
+The docker images are available on GitHub package registry and can be found here: https://github.com/AkashRajpurohit/git-sync/pkgs/container/git-sync
 
 For finding the `PGID` and `PUID` values, you can use these commands:
 

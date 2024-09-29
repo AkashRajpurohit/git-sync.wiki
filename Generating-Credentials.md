@@ -18,3 +18,7 @@ For Bitbucket, you can find your account username here: https://bitbucket.org/ac
 Ensure you give it the necessary read permissions to be able to clone your private repositories as well. See example below
 
 <img width="686" alt="image" src="https://github.com/user-attachments/assets/471979cd-9ecf-4a51-ad58-3c2f9fe3c12e">
+
+## Forgejo
+
+For Forgejo, your config userame is your account's username and for token you need to go to this page: https://codeberg.org/user/settings/applications and generate a new access token with at least read permissions for user and repository.

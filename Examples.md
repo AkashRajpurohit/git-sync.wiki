@@ -55,6 +55,24 @@ server:
   protocol: https
 ```
 
+### Forgejo
+
+```yaml
+username: your-forgejo-username
+token: your-access-token
+include_wiki: true
+include_repos: []
+exclude_repos: []
+include_orgs: []
+exclude_orgs: []
+backup_dir: /path/to/backup
+include_forks: false
+platform: forgejo
+server:
+  domain: codeberg.org
+  protocol: https
+```
+
 > **NOTE:** For BitBucket you need to also add the `workspace` key which is not required for GitHub or GitLab
 
 ## Example configurations for different use-cases

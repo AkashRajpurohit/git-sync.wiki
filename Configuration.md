@@ -19,6 +19,7 @@ username: <username>
 
 # Server settings
 backup_dir: /path/to/backup
+clone_type: bare # Clone type: bare, shallow, mirror or full. Default: bare
 cron: 0 0 * * * # run every 24 hours at 00:00
 platform: github
 server:
@@ -38,6 +39,7 @@ server:
 | `exclude_orgs`  | A list of orgs to exclude from the backup. If set then all organization repositories except these orgs will be backed up.                                                                                                                                           | No (Default is `[]`)                                            |                                       |
 | `backup_dir`    | The directory where the repositories will be backed up.                                                                                                                                                                                                             | No  (Default is `~/git-backups`)                                |
 | `cron`          | The cron expression to run the sync job periodically.                                                                                                                                                                                                               | No (Default is `""`)                                            |
+| `clone_type`          | The type of clone you want to perform. Options are: `bare`, `shallow`, `mirror` or `full`                                                                                                                                                                                                            | No (Default is `bare`)                                            |
 | `platform`      | The platform to use for syncing repositories. Currently, it supports `github`, `gitlab`, `bitbucket` or `forgejo`.                                                                                                                                                            | No (Default is `github`)                                        |
 | `server`        | The server settings. This includes the `domain` and the `protocol` which is `http` or `https`                                                                                                                                                                       | No (Default is `{"domain": "github.com", "protocol": "https"}`) |
 | `workspace`     | The workspace name.                                                                                                                                                                                                                                                 | Yes (only if the platform is `bitbucket`)                       |

@@ -12,6 +12,7 @@ include_orgs: []
 exclude_orgs: []
 backup_dir: /path/to/backup
 include_forks: false
+clone_type: bare
 platform: github
 server:
   domain: github.com
@@ -30,9 +31,29 @@ include_orgs: []
 exclude_orgs: []
 backup_dir: /path/to/backup
 include_forks: false
+clone_type: bare
 platform: gitlab
 server:
   domain: gitlab.com
+  protocol: https
+```
+
+### Forgejo
+
+```yaml
+username: your-forgejo-username
+token: your-access-token
+include_wiki: true
+include_repos: []
+exclude_repos: []
+include_orgs: []
+exclude_orgs: []
+backup_dir: /path/to/backup
+include_forks: false
+clone_type: bare
+platform: forgejo
+server:
+  domain: codeberg.org
   protocol: https
 ```
 
@@ -49,27 +70,10 @@ include_orgs: []
 exclude_orgs: []
 backup_dir: /path/to/backup
 include_forks: false
+clone_type: bare
 platform: bitbucket
 server:
   domain: bitbucket.org
-  protocol: https
-```
-
-### Forgejo
-
-```yaml
-username: your-forgejo-username
-token: your-access-token
-include_wiki: true
-include_repos: []
-exclude_repos: []
-include_orgs: []
-exclude_orgs: []
-backup_dir: /path/to/backup
-include_forks: false
-platform: forgejo
-server:
-  domain: codeberg.org
   protocol: https
 ```
 
@@ -89,6 +93,7 @@ include_orgs: []
 exclude_orgs: []
 backup_dir: /path/to/backup
 include_forks: false
+clone_type: bare
 cron: * * * * *
 platform: github
 server:
@@ -108,6 +113,7 @@ include_orgs: []
 exclude_orgs: []
 backup_dir: /path/to/backup
 include_forks: true
+clone_type: bare
 platform: github
 server:
   domain: github.com
@@ -126,6 +132,7 @@ include_orgs: []
 exclude_orgs: []
 backup_dir: /path/to/backup
 include_forks: false
+clone_type: bare
 platform: github
 server:
   domain: github.com
@@ -144,6 +151,7 @@ include_orgs: []
 exclude_orgs: []
 backup_dir: /path/to/backup
 include_forks: false
+clone_type: bare
 platform: github
 server:
   domain: github.com
@@ -162,6 +170,7 @@ include_orgs: []
 exclude_orgs: []
 backup_dir: /path/to/backup
 include_forks: false
+clone_type: bare
 platform: github
 server:
   domain: github.com
@@ -180,6 +189,7 @@ include_orgs: []
 exclude_orgs: []
 backup_dir: /path/to/backup
 include_forks: false
+clone_type: bare
 platform: github
 server:
   domain: github.com
@@ -198,6 +208,7 @@ include_orgs: ["org1", "org2"]
 exclude_orgs: []
 backup_dir: /path/to/backup
 include_forks: false
+clone_type: bare
 platform: github
 server:
   domain: github.com
@@ -216,6 +227,7 @@ include_orgs: []
 exclude_orgs: ["org1", "org2"]
 backup_dir: /path/to/backup
 include_forks: false
+clone_type: bare
 platform: github
 server:
   domain: github.com
@@ -238,6 +250,7 @@ include_orgs: []
 exclude_orgs: []
 backup_dir: /path/to/backup
 include_forks: false
+clone_type: bare
 platform: github
 server:
   domain: github.com
@@ -256,6 +269,7 @@ include_orgs: []
 exclude_orgs: []
 backup_dir: /path/to/backup
 include_forks: false
+clone_type: bare
 platform: github
 server:
   domain: github.com

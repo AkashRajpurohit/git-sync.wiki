@@ -47,7 +47,3 @@ server:
 > Note: The `include_repos`, `exclude_repos`, `include_orgs` and `exclude_orgs` fields accept repository/organization name as well as glob patterns. The patterns supported are those defined by [filepath.Match](https://pkg.go.dev/path/filepath#Match).
 
 Here are [some examples](https://github.com/AkashRajpurohit/git-sync/wiki/Examples) you can see for different configurations
-
-> Note: The `include_repos`, `exclude_repos`, `include_orgs` and `exclude_orgs` fields accept repository/organization name as well as glob patterns. The patterns supported are those defined by [filepath.Match](https://pkg.go.dev/path/filepath#Match).
-
-Here are [some examples](https://github.com/AkashRajpurohit/git-sync/wiki/Examples) you can see for different configurations

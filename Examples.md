@@ -10,6 +10,7 @@ include_repos: []
 exclude_repos: []
 include_orgs: []
 exclude_orgs: []
+raw_git_urls: []
 backup_dir: /path/to/backup
 include_forks: false
 clone_type: bare
@@ -29,6 +30,7 @@ include_repos: []
 exclude_repos: []
 include_orgs: []
 exclude_orgs: []
+raw_git_urls: []
 backup_dir: /path/to/backup
 include_forks: false
 clone_type: bare
@@ -48,6 +50,7 @@ include_repos: []
 exclude_repos: []
 include_orgs: []
 exclude_orgs: []
+raw_git_urls: []
 backup_dir: /path/to/backup
 include_forks: false
 clone_type: bare
@@ -68,6 +71,7 @@ include_repos: []
 exclude_repos: []
 include_orgs: []
 exclude_orgs: []
+raw_git_urls: []
 backup_dir: /path/to/backup
 include_forks: false
 clone_type: bare
@@ -267,6 +271,26 @@ include_repos: []
 exclude_repos: ["repo*"]
 include_orgs: []
 exclude_orgs: []
+backup_dir: /path/to/backup
+include_forks: false
+clone_type: bare
+platform: github
+server:
+  domain: github.com
+  protocol: https
+```
+
+### Include Raw Git URLs
+
+```yaml
+username: your-github-username
+token: your-personal-access-token
+include_wiki: true
+include_repos: []
+exclude_repos: []
+include_orgs: []
+exclude_orgs: []
+raw_git_urls: ['https://github.com/selfhst/icons']
 backup_dir: /path/to/backup
 include_forks: false
 clone_type: bare

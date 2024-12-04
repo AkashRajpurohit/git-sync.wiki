@@ -12,6 +12,7 @@ include_repos: [] # Include specific repositories
 exclude_repos: [] # Exclude specific repositories
 include_orgs: [] # Include repositories from specific organizations
 exclude_orgs: [] # Exclude repositories from specific organizations
+raw_git_urls: [] # Raw valid git URLs
 
 # Authentication
 token: <personal_access_token>
@@ -37,6 +38,7 @@ server:
 | `exclude_repos` | A list of repositories to exclude from the backup. If set then all repositories except these will be backed up.                                                                                                                                                     | No (Default is `[]`)                                            |
 | `include_orgs`  | A list of orgs to include in the backup. If set then repositories only from these organizations will be backed up                                                                                                                                                   | No (Default is `[]`)                                            |
 | `exclude_orgs`  | A list of orgs to exclude from the backup. If set then all organization repositories except these orgs will be backed up.                                                                                                                                           | No (Default is `[]`)                                            |                                       |
+| `raw_git_urls`     | A list of raw git URLs to sync                                                                                                                                                                                                                                                 | No (Default is `[]`)                      |
 | `backup_dir`    | The directory where the repositories will be backed up.                                                                                                                                                                                                             | No  (Default is `~/git-backups`)                                |
 | `cron`          | The cron expression to run the sync job periodically.                                                                                                                                                                                                               | No (Default is `""`)                                            |
 | `clone_type`          | The type of clone you want to perform. Options are: `bare`, `shallow`, `mirror` or `full`                                                                                                                                                                                                            | No (Default is `bare`)                                            |

@@ -22,6 +22,7 @@ username: <username>
 backup_dir: /path/to/backup
 clone_type: bare # Clone type: bare, shallow, mirror or full. Default: bare
 cron: 0 0 * * * # run every 24 hours at 00:00
+concurrency: 5
 platform: github
 server:
   domain: github.com
@@ -41,6 +42,7 @@ server:
 | `raw_git_urls`     | A list of raw git URLs to sync                                                                                                                                                                                                                                                 | No (Default is `[]`)                      |
 | `backup_dir`    | The directory where the repositories will be backed up.                                                                                                                                                                                                             | No  (Default is `~/git-backups`)                                |
 | `cron`          | The cron expression to run the sync job periodically.                                                                                                                                                                                                               | No (Default is `""`)                                            |
+| `concurrency`          | Number of repos being synced concurrently.                                                                                                                                                                                                             | No (Default is `"5"`)                                            |
 | `clone_type`          | The type of clone you want to perform. Options are: `bare`, `shallow`, `mirror` or `full`                                                                                                                                                                                                            | No (Default is `bare`)                                            |
 | `platform`      | The platform to use for syncing repositories. Currently, it supports `github`, `gitlab`, `bitbucket` or `forgejo`.                                                                                                                                                            | No (Default is `github`)                                        |
 | `server`        | The server settings. This includes the `domain` and the `protocol` which is `http` or `https`                                                                                                                                                                       | No (Default is `{"domain": "github.com", "protocol": "https"}`) |

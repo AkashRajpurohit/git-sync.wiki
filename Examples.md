@@ -14,6 +14,7 @@ raw_git_urls: []
 backup_dir: /path/to/backup
 include_forks: false
 clone_type: bare
+concurrency: 5
 platform: github
 server:
   domain: github.com
@@ -34,6 +35,7 @@ raw_git_urls: []
 backup_dir: /path/to/backup
 include_forks: false
 clone_type: bare
+concurrency: 5
 platform: gitlab
 server:
   domain: gitlab.com
@@ -54,6 +56,7 @@ raw_git_urls: []
 backup_dir: /path/to/backup
 include_forks: false
 clone_type: bare
+concurrency: 5
 platform: forgejo
 server:
   domain: codeberg.org
@@ -75,6 +78,7 @@ raw_git_urls: []
 backup_dir: /path/to/backup
 include_forks: false
 clone_type: bare
+concurrency: 5
 platform: bitbucket
 server:
   domain: bitbucket.org
@@ -98,6 +102,7 @@ exclude_orgs: []
 backup_dir: /path/to/backup
 include_forks: false
 clone_type: bare
+concurrency: 5
 cron: * * * * *
 platform: github
 server:
@@ -118,6 +123,7 @@ exclude_orgs: []
 backup_dir: /path/to/backup
 include_forks: true
 clone_type: bare
+concurrency: 5
 platform: github
 server:
   domain: github.com
@@ -137,6 +143,7 @@ exclude_orgs: []
 backup_dir: /path/to/backup
 include_forks: false
 clone_type: bare
+concurrency: 5
 platform: github
 server:
   domain: github.com
@@ -156,6 +163,7 @@ exclude_orgs: []
 backup_dir: /path/to/backup
 include_forks: false
 clone_type: bare
+concurrency: 5
 platform: github
 server:
   domain: github.com
@@ -175,6 +183,7 @@ exclude_orgs: []
 backup_dir: /path/to/backup
 include_forks: false
 clone_type: bare
+concurrency: 5
 platform: github
 server:
   domain: github.com
@@ -194,6 +203,7 @@ exclude_orgs: []
 backup_dir: /path/to/backup
 include_forks: false
 clone_type: bare
+concurrency: 5
 platform: github
 server:
   domain: github.com
@@ -213,6 +223,7 @@ exclude_orgs: []
 backup_dir: /path/to/backup
 include_forks: false
 clone_type: bare
+concurrency: 5
 platform: github
 server:
   domain: github.com
@@ -232,6 +243,7 @@ exclude_orgs: ["org1", "org2"]
 backup_dir: /path/to/backup
 include_forks: false
 clone_type: bare
+concurrency: 5
 platform: github
 server:
   domain: github.com
@@ -255,6 +267,7 @@ exclude_orgs: []
 backup_dir: /path/to/backup
 include_forks: false
 clone_type: bare
+concurrency: 5
 platform: github
 server:
   domain: github.com
@@ -274,6 +287,7 @@ exclude_orgs: []
 backup_dir: /path/to/backup
 include_forks: false
 clone_type: bare
+concurrency: 5
 platform: github
 server:
   domain: github.com
@@ -294,6 +308,7 @@ raw_git_urls: ['https://github.com/selfhst/icons']
 backup_dir: /path/to/backup
 include_forks: false
 clone_type: bare
+concurrency: 5
 platform: github
 server:
   domain: github.com

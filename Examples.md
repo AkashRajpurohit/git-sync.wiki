@@ -297,9 +297,8 @@ server:
 ### Include Raw Git URLs
 
 ```yaml
-include_wiki: true
 raw_git_urls: ['https://github.com/selfhst/icons']
 backup_dir: /path/to/backup
-clone_type: bare
+clone_type: full
 concurrency: 5
 ```

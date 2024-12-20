@@ -15,8 +15,8 @@ exclude_orgs: [] # Exclude repositories from specific organizations
 raw_git_urls: [] # Raw valid git URLs
 
 # Authentication
-token: <personal_access_token>
 username: <username>
+tokens: ['<token 1'>]
 
 # Server settings
 backup_dir: /path/to/backup
@@ -31,8 +31,8 @@ server:
 
 | Field           | Description                                                                                                                                                                                                                                                         | Required                                                        |
 | --------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------- |
-| `username`      | Your GitHub username.                                                                                                                                                                                                                                               | Yes                                                             |
-| `token`         | Your GitHub personal access token. You can create a new token [here](https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/managing-your-personal-access-tokens#about-personal-access-tokens). Ensure that the token has the `repo` scope. | Yes                                                             |
+| `username`      | Your service username.                                                                                                                                                                                                                                               | Yes                                                             |
+| `tokens`         | List of service personal access token. You can create a new token [here](https://github.com/AkashRajpurohit/git-sync/wiki/Generating-Credentials). Ensure that the token has the `repo` scope. | Yes                                                             |
 | `include_wiki` | Include wiki in your backup process along with the code.                                                                                                                                                             | No (Default is `true`)                                         |
 | `include_forks` | If set to `true`, forks of the user's repositories will also be backed up. Default is `false`.                                                                                                                                                                      | No (Default is `false`)    
 | `include_repos` | A list of repositories to include in the backup. If set then only these repositories will be backed up.                                                                                                                                                             | No (Default is `[]`)                                            |

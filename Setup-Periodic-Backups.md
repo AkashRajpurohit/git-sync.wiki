@@ -6,7 +6,13 @@ There are mainly two ways to set up periodic backups for git-sync:
 
 With the [0.7.0 release](https://github.com/AkashRajpurohit/git-sync/releases/tag/v0.7.0), we now have a dedicated option to run git-sync in cron mode. All you need to do is to add the [`cron` option in your config file](https://github.com/AkashRajpurohit/git-sync/wiki/Configuration) or use the [`--cron` flag](https://github.com/AkashRajpurohit/git-sync/wiki/Commands-and-Flags#setup-cron).
 
+If you are using `--cron` option, you need to ensure that the service is always running in the background. For that you can use [SystemD service](https://akashrajpurohit.com/blog/keep-your-services-running-in-the-background-with-systemd/?ref=git-sync-wiki) to keep running it in background.
+
+You can find the example `gitsync.service` file and instructions of setting it up [here](https://github.com/AkashRajpurohit/git-sync/tree/main/systemd)
+
 ## Setup cronjobs yourself
+
+If you don't want to use the in-built `--cron` option, you can still go ahead and setup cronjobs on your system directly to run git-sync periodically. Here are few ways to setup cron job based on different operating system.
 
 ### Unix-based Systems
 

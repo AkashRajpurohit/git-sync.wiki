@@ -6,9 +6,10 @@ There are mainly two ways to set up periodic backups for git-sync:
 
 With the [0.7.0 release](https://github.com/AkashRajpurohit/git-sync/releases/tag/v0.7.0), we now have a dedicated option to run git-sync in cron mode. All you need to do is to add the [`cron` option in your config file](https://github.com/AkashRajpurohit/git-sync/wiki/Configuration) or use the [`--cron` flag](https://github.com/AkashRajpurohit/git-sync/wiki/Commands-and-Flags#setup-cron).
 
-If you are using `--cron` option, you need to ensure that the service is always running in the background. For that you can use [SystemD service](https://akashrajpurohit.com/blog/keep-your-services-running-in-the-background-with-systemd/?ref=git-sync-wiki) to keep running it in background.
+### Run in Background via SystemD service
+If you are using `--cron` option, you need to ensure that the service is always running in the background. For that you can use [SystemD service](https://akashrajpurohit.com/blog/keep-your-services-running-in-the-background-with-systemd/?ref=git-sync-wiki) to keep running it in background. You can find the example `gitsync.service` file and instructions of setting it up [here](https://github.com/AkashRajpurohit/git-sync/tree/main/systemd)
 
-You can find the example `gitsync.service` file and instructions of setting it up [here](https://github.com/AkashRajpurohit/git-sync/tree/main/systemd)
+### Run in Background via Docker
 
 Apart from running it via SystemD, you can also opt to run git-sync [via Docker](https://github.com/AkashRajpurohit/git-sync/wiki/Installation#with-docker).
 

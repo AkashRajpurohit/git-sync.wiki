@@ -10,6 +10,8 @@ If you are using `--cron` option, you need to ensure that the service is always 
 
 You can find the example `gitsync.service` file and instructions of setting it up [here](https://github.com/AkashRajpurohit/git-sync/tree/main/systemd)
 
+Apart from running it via SystemD, you can also opt to run git-sync [via Docker](https://github.com/AkashRajpurohit/git-sync/wiki/Installation#with-docker).
+
 ## Setup cronjobs yourself
 
 If you don't want to use the in-built `--cron` option, you can still go ahead and setup cronjobs on your system directly to run git-sync periodically. Here are few ways to setup cron job based on different operating system.

@@ -16,7 +16,7 @@ raw_git_urls: [] # Raw valid git URLs
 
 # Authentication
 username: <username>
-tokens: ['<token 1'>]
+tokens: [<token 1>]
 
 # Server settings
 backup_dir: /path/to/backup

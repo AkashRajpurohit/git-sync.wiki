@@ -15,6 +15,9 @@ backup_dir: /path/to/backup
 include_forks: false
 clone_type: bare
 concurrency: 5
+retry:
+  count: 3
+  delay: 10 # in seconds
 platform: github
 server:
   domain: github.com
@@ -36,6 +39,9 @@ backup_dir: /path/to/backup
 include_forks: false
 clone_type: bare
 concurrency: 5
+retry:
+  count: 3
+  delay: 10 # in seconds
 platform: gitlab
 server:
   domain: gitlab.com
@@ -57,6 +63,9 @@ backup_dir: /path/to/backup
 include_forks: false
 clone_type: bare
 concurrency: 5
+retry:
+  count: 3
+  delay: 10 # in seconds
 platform: forgejo
 server:
   domain: codeberg.org
@@ -79,6 +88,9 @@ backup_dir: /path/to/backup
 include_forks: false
 clone_type: bare
 concurrency: 5
+retry:
+  count: 3
+  delay: 10 # in seconds
 platform: bitbucket
 server:
   domain: bitbucket.org
@@ -103,6 +115,9 @@ backup_dir: /path/to/backup
 include_forks: false
 clone_type: bare
 concurrency: 5
+retry:
+  count: 3
+  delay: 10 # in seconds
 cron: * * * * *
 platform: github
 server:
@@ -124,6 +139,9 @@ backup_dir: /path/to/backup
 include_forks: true
 clone_type: bare
 concurrency: 5
+retry:
+  count: 3
+  delay: 10 # in seconds
 platform: github
 server:
   domain: github.com
@@ -144,6 +162,9 @@ backup_dir: /path/to/backup
 include_forks: false
 clone_type: bare
 concurrency: 5
+retry:
+  count: 3
+  delay: 10 # in seconds
 platform: github
 server:
   domain: github.com
@@ -164,6 +185,9 @@ backup_dir: /path/to/backup
 include_forks: false
 clone_type: bare
 concurrency: 5
+retry:
+  count: 3
+  delay: 10 # in seconds
 platform: github
 server:
   domain: github.com
@@ -184,6 +208,9 @@ backup_dir: /path/to/backup
 include_forks: false
 clone_type: bare
 concurrency: 5
+retry:
+  count: 3
+  delay: 10 # in seconds
 platform: github
 server:
   domain: github.com
@@ -204,6 +231,9 @@ backup_dir: /path/to/backup
 include_forks: false
 clone_type: bare
 concurrency: 5
+retry:
+  count: 3
+  delay: 10 # in seconds
 platform: github
 server:
   domain: github.com
@@ -224,6 +254,9 @@ backup_dir: /path/to/backup
 include_forks: false
 clone_type: bare
 concurrency: 5
+retry:
+  count: 3
+  delay: 10 # in seconds
 platform: github
 server:
   domain: github.com
@@ -244,6 +277,9 @@ backup_dir: /path/to/backup
 include_forks: false
 clone_type: bare
 concurrency: 5
+retry:
+  count: 3
+  delay: 10 # in seconds
 platform: github
 server:
   domain: github.com
@@ -268,6 +304,9 @@ backup_dir: /path/to/backup
 include_forks: false
 clone_type: bare
 concurrency: 5
+retry:
+  count: 3
+  delay: 10 # in seconds
 platform: github
 server:
   domain: github.com
@@ -288,6 +327,9 @@ backup_dir: /path/to/backup
 include_forks: false
 clone_type: bare
 concurrency: 5
+retry:
+  count: 3
+  delay: 10 # in seconds
 platform: github
 server:
   domain: github.com
@@ -301,4 +343,7 @@ raw_git_urls: ['https://github.com/selfhst/icons']
 backup_dir: /path/to/backup
 clone_type: full
 concurrency: 5
+retry:
+  count: 3
+  delay: 10 # in seconds
 ```

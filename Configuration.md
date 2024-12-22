@@ -23,6 +23,9 @@ backup_dir: /path/to/backup
 clone_type: bare # Clone type: bare, shallow, mirror or full. Default: bare
 cron: 0 0 * * * # run every 24 hours at 00:00
 concurrency: 5
+retry:
+  count: 3
+  delay: 10 # in seconds
 platform: github
 server:
   domain: github.com
@@ -44,6 +47,7 @@ server:
 | `cron`          | The cron expression to run the sync job periodically.                                                                                                                                                                                                               | No (Default is `""`)                                            |
 | `concurrency`          | Number of repos being synced concurrently.                                                                                                                                                                                                             | No<sup>*</sup> (Default is `"5"`)                                            |
 | `clone_type`          | The type of clone you want to perform. Options are: `bare`, `shallow`, `mirror` or `full`                                                                                                                                                                                                            | No<sup>*</sup> (Default is `bare`)                                            |
+| `retry`        | The retry config. Allows user's to set a retry count and delay to auto-retry the failures during sync operations.                                                                                                                                                                       | No |
 | `platform`      | The platform to use for syncing repositories. Currently, it supports `github`, `gitlab`, `bitbucket` or `forgejo`.                                                                                                                                                            | No (Default is `github`)                                        |
 | `server`        | The server settings. This includes the `domain` and the `protocol` which is `http` or `https`                                                                                                                                                                       | No (Default is `{"domain": "github.com", "protocol": "https"}`) |
 | `workspace`     | The workspace name.                                                                                                                                                                                                                                                 | Yes (only if the platform is `bitbucket`)                       |

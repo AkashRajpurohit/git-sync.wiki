@@ -4,7 +4,7 @@
 
 ```yaml
 username: your-github-username
-token: [your-personal-access-token]
+tokens: [your-personal-access-token]
 include_wiki: true
 include_repos: []
 exclude_repos: []
@@ -28,7 +28,7 @@ server:
 
 ```yaml
 username: your-gitlab-username
-token: [your-personal-access-token]
+tokens: [your-personal-access-token]
 include_wiki: true
 include_repos: []
 exclude_repos: []
@@ -48,11 +48,35 @@ server:
   protocol: https
 ```
 
+### Gitea
+
+```yaml
+username: your-gitea-username
+tokens: [your-personal-access-token]
+include_wiki: true
+include_repos: []
+exclude_repos: []
+include_orgs: []
+exclude_orgs: []
+raw_git_urls: []
+backup_dir: /path/to/backup
+include_forks: false
+clone_type: bare
+concurrency: 5
+retry:
+  count: 3
+  delay: 10 # in seconds
+platform: gitea
+server:
+  domain: gitea.com
+  protocol: https
+```
+
 ### Forgejo
 
 ```yaml
 username: your-forgejo-username
-token: [your-personal-access-token]
+tokens: [your-personal-access-token]
 include_wiki: true
 include_repos: []
 exclude_repos: []
@@ -76,7 +100,7 @@ server:
 
 ```yaml
 username: your-bitbucket-username
-token: [your-app-password]
+tokens: [your-app-password]
 workspace: you-bitbucker-workspace
 include_wiki: true
 include_repos: []
@@ -105,7 +129,7 @@ server:
 
 ```yaml
 username: your-github-username
-token: [your-personal-access-token]
+tokens: [your-personal-access-token]
 include_wiki: true
 include_repos: []
 exclude_repos: []
@@ -129,7 +153,7 @@ server:
 
 ```yaml
 username: your-github-username
-token: [your-personal-access-token]
+tokens: [your-personal-access-token]
 include_wiki: true
 include_repos: []
 exclude_repos: []
@@ -152,7 +176,7 @@ server:
 
 ```yaml
 username: your-github-username
-token: [your-personal-access-token]
+tokens: [your-personal-access-token]
 include_wiki: true
 include_repos: []
 exclude_repos: []
@@ -175,7 +199,7 @@ server:
 
 ```yaml
 username: your-github-username
-token: [your-personal-access-token]
+tokens: [your-personal-access-token]
 include_wiki: true
 include_repos: []
 exclude_repos: ["repo1", "repo2"]
@@ -198,7 +222,7 @@ server:
 
 ```yaml
 username: your-github-username
-token: [your-personal-access-token]
+tokens: [your-personal-access-token]
 include_wiki: true
 include_repos: ["repo1"]
 exclude_repos: []
@@ -221,7 +245,7 @@ server:
 
 ```yaml
 username: your-github-username
-token: [your-personal-access-token]
+tokens: [your-personal-access-token]
 include_wiki: true
 include_repos: ["repo1"]
 exclude_repos: ["repo2", "repo3"]
@@ -244,7 +268,7 @@ server:
 
 ```yaml
 username: your-github-username
-token: [your-personal-access-token]
+tokens: [your-personal-access-token]
 include_wiki: true
 include_repos: []
 exclude_repos: []
@@ -267,7 +291,7 @@ Similarly, you can exclude repositories from specific organizations:
 
 ```yaml
 username: your-github-username
-token: [your-personal-access-token]
+tokens: [your-personal-access-token]
 include_wiki: true
 include_repos: []
 exclude_repos: []
@@ -294,7 +318,7 @@ To include all repos which start with `repo`, you can use the following configur
 
 ```yaml
 username: your-github-username
-token: [your-personal-access-token]
+tokens: [your-personal-access-token]
 include_wiki: true
 include_repos: ["repo*"]
 exclude_repos: []
@@ -317,7 +341,7 @@ Same way, you can exclude all repos which start with `repo`:
 
 ```yaml
 username: your-github-username
-token: [your-personal-access-token]
+tokens: [your-personal-access-token]
 include_wiki: true
 include_repos: []
 exclude_repos: ["repo*"]

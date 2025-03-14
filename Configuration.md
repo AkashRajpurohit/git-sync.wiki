@@ -30,6 +30,20 @@ platform: github
 server:
   domain: github.com
   protocol: https
+notification:
+  enabled: true
+  only_failures: false
+  ntfy:
+    topic: 'backup'
+    server: 'https://ntfy.sh' # Optional
+    username: 'akash' # Optional
+    password: 'password' # Optional
+    priority: 4 # Optional (1-5)
+    tags: ['backup'] # Optional
+  gotify:
+    url: 'http://localhost:2444'
+    app_token: 'your_app_token'
+    priority: 4 # Optional (1-5)
 ```
 
 | Field           | Description                                                                                                                                                                                                                                                         | Required                                                        |
@@ -51,6 +65,7 @@ server:
 | `retry`        | The retry config. Allows user's to set a retry count and delay to auto-retry the failures during sync operations.                                                                                                                                                                       | No |
 | `server`        | The server settings. This includes the `domain` and the `protocol` which is `http` or `https`. This is helpful if you are self hosting your git server.                                                                                                                                                                       | No |
 | `workspace`     | The workspace name.                                                                                                                                                                                                                                                 | Yes (only if the platform is `bitbucket`)                       |
+| `notification`     | Notification config, more details can be seen from the above sample configuration                                                                                                                                                                                                                                               | No                      |
 
 > '*' means that currently it is not required while we are before v1 release to maintain backward compatibility, but that can change after v1 release.
 

@@ -22,6 +22,20 @@ platform: github
 server:
   domain: github.com
   protocol: https
+notification:
+  enabled: true
+  only_failures: false
+  ntfy:
+    topic: 'backup'
+    server: 'https://ntfy.sh' # Optional
+    username: 'akash' # Optional
+    password: 'password' # Optional
+    priority: 4 # Optional (1-5)
+    tags: ['backup'] # Optional
+  gotify:
+    url: 'http://localhost:2444'
+    app_token: 'your_app_token'
+    priority: 4 # Optional (1-5)
 ```
 
 ### GitLab
@@ -46,6 +60,20 @@ platform: gitlab
 server:
   domain: gitlab.com
   protocol: https
+notification:
+  enabled: true
+  only_failures: false
+  ntfy:
+    topic: 'backup'
+    server: 'https://ntfy.sh' # Optional
+    username: 'akash' # Optional
+    password: 'password' # Optional
+    priority: 4 # Optional (1-5)
+    tags: ['backup'] # Optional
+  gotify:
+    url: 'http://localhost:2444'
+    app_token: 'your_app_token'
+    priority: 4 # Optional (1-5)
 ```
 
 ### Gitea
@@ -70,6 +98,20 @@ platform: gitea
 server:
   domain: gitea.com
   protocol: https
+notification:
+  enabled: true
+  only_failures: false
+  ntfy:
+    topic: 'backup'
+    server: 'https://ntfy.sh' # Optional
+    username: 'akash' # Optional
+    password: 'password' # Optional
+    priority: 4 # Optional (1-5)
+    tags: ['backup'] # Optional
+  gotify:
+    url: 'http://localhost:2444'
+    app_token: 'your_app_token'
+    priority: 4 # Optional (1-5)
 ```
 
 ### Forgejo
@@ -94,6 +136,20 @@ platform: forgejo
 server:
   domain: codeberg.org
   protocol: https
+notification:
+  enabled: true
+  only_failures: false
+  ntfy:
+    topic: 'backup'
+    server: 'https://ntfy.sh' # Optional
+    username: 'akash' # Optional
+    password: 'password' # Optional
+    priority: 4 # Optional (1-5)
+    tags: ['backup'] # Optional
+  gotify:
+    url: 'http://localhost:2444'
+    app_token: 'your_app_token'
+    priority: 4 # Optional (1-5)
 ```
 
 ### BitBucket
@@ -119,6 +175,20 @@ platform: bitbucket
 server:
   domain: bitbucket.org
   protocol: https
+notification:
+  enabled: true
+  only_failures: false
+  ntfy:
+    topic: 'backup'
+    server: 'https://ntfy.sh' # Optional
+    username: 'akash' # Optional
+    password: 'password' # Optional
+    priority: 4 # Optional (1-5)
+    tags: ['backup'] # Optional
+  gotify:
+    url: 'http://localhost:2444'
+    app_token: 'your_app_token'
+    priority: 4 # Optional (1-5)
 ```
 
 > **NOTE:** For BitBucket you need to also add the `workspace` key which is not required for GitHub or GitLab
@@ -147,6 +217,20 @@ platform: github
 server:
   domain: github.com
   protocol: https
+notification:
+  enabled: true
+  only_failures: false
+  ntfy:
+    topic: 'backup'
+    server: 'https://ntfy.sh' # Optional
+    username: 'akash' # Optional
+    password: 'password' # Optional
+    priority: 4 # Optional (1-5)
+    tags: ['backup'] # Optional
+  gotify:
+    url: 'http://localhost:2444'
+    app_token: 'your_app_token'
+    priority: 4 # Optional (1-5)
 ```
 
 ### Include all repositories that I own (even forks)
@@ -170,6 +254,20 @@ platform: github
 server:
   domain: github.com
   protocol: https
+notification:
+  enabled: true
+  only_failures: false
+  ntfy:
+    topic: 'backup'
+    server: 'https://ntfy.sh' # Optional
+    username: 'akash' # Optional
+    password: 'password' # Optional
+    priority: 4 # Optional (1-5)
+    tags: ['backup'] # Optional
+  gotify:
+    url: 'http://localhost:2444'
+    app_token: 'your_app_token'
+    priority: 4 # Optional (1-5)
 ```
 
 ### Include all repositories that I own excluding forks
@@ -193,6 +291,20 @@ platform: github
 server:
   domain: github.com
   protocol: https
+notification:
+  enabled: true
+  only_failures: false
+  ntfy:
+    topic: 'backup'
+    server: 'https://ntfy.sh' # Optional
+    username: 'akash' # Optional
+    password: 'password' # Optional
+    priority: 4 # Optional (1-5)
+    tags: ['backup'] # Optional
+  gotify:
+    url: 'http://localhost:2444'
+    app_token: 'your_app_token'
+    priority: 4 # Optional (1-5)
 ```
 
 ### Include all repositories that I own excluding forks and some repositories
@@ -216,6 +328,20 @@ platform: github
 server:
   domain: github.com
   protocol: https
+notification:
+  enabled: true
+  only_failures: false
+  ntfy:
+    topic: 'backup'
+    server: 'https://ntfy.sh' # Optional
+    username: 'akash' # Optional
+    password: 'password' # Optional
+    priority: 4 # Optional (1-5)
+    tags: ['backup'] # Optional
+  gotify:
+    url: 'http://localhost:2444'
+    app_token: 'your_app_token'
+    priority: 4 # Optional (1-5)
 ```
 
 ### Include only specific repositories
@@ -239,6 +365,20 @@ platform: github
 server:
   domain: github.com
   protocol: https
+notification:
+  enabled: true
+  only_failures: false
+  ntfy:
+    topic: 'backup'
+    server: 'https://ntfy.sh' # Optional
+    username: 'akash' # Optional
+    password: 'password' # Optional
+    priority: 4 # Optional (1-5)
+    tags: ['backup'] # Optional
+  gotify:
+    url: 'http://localhost:2444'
+    app_token: 'your_app_token'
+    priority: 4 # Optional (1-5)
 ```
 
 > **NOTE:** In the above example if you passed `exclude_repos` as well then it will be ignored since you have passed `include_repos`. So an example like below will still have the same effect as above and only "repo1" will be backed up.
@@ -262,6 +402,20 @@ platform: github
 server:
   domain: github.com
   protocol: https
+notification:
+  enabled: true
+  only_failures: false
+  ntfy:
+    topic: 'backup'
+    server: 'https://ntfy.sh' # Optional
+    username: 'akash' # Optional
+    password: 'password' # Optional
+    priority: 4 # Optional (1-5)
+    tags: ['backup'] # Optional
+  gotify:
+    url: 'http://localhost:2444'
+    app_token: 'your_app_token'
+    priority: 4 # Optional (1-5)
 ```
 
 ### Include / Exclude repositories only from specific organizations
@@ -285,6 +439,20 @@ platform: github
 server:
   domain: github.com
   protocol: https
+notification:
+  enabled: true
+  only_failures: false
+  ntfy:
+    topic: 'backup'
+    server: 'https://ntfy.sh' # Optional
+    username: 'akash' # Optional
+    password: 'password' # Optional
+    priority: 4 # Optional (1-5)
+    tags: ['backup'] # Optional
+  gotify:
+    url: 'http://localhost:2444'
+    app_token: 'your_app_token'
+    priority: 4 # Optional (1-5)
 ```
 
 Similarly, you can exclude repositories from specific organizations:
@@ -308,6 +476,20 @@ platform: github
 server:
   domain: github.com
   protocol: https
+notification:
+  enabled: true
+  only_failures: false
+  ntfy:
+    topic: 'backup'
+    server: 'https://ntfy.sh' # Optional
+    username: 'akash' # Optional
+    password: 'password' # Optional
+    priority: 4 # Optional (1-5)
+    tags: ['backup'] # Optional
+  gotify:
+    url: 'http://localhost:2444'
+    app_token: 'your_app_token'
+    priority: 4 # Optional (1-5)
 ```
 
 > **NOTE:** When you are using `exclude_orgs` option, it means that all _organization_ repositories from the organizations mentioned in the list will be excluded from the backup. If you want to exclude only specific repositories from the organizations then you can use `exclude_repos` option.
@@ -335,6 +517,20 @@ platform: github
 server:
   domain: github.com
   protocol: https
+notification:
+  enabled: true
+  only_failures: false
+  ntfy:
+    topic: 'backup'
+    server: 'https://ntfy.sh' # Optional
+    username: 'akash' # Optional
+    password: 'password' # Optional
+    priority: 4 # Optional (1-5)
+    tags: ['backup'] # Optional
+  gotify:
+    url: 'http://localhost:2444'
+    app_token: 'your_app_token'
+    priority: 4 # Optional (1-5)
 ```
 
 Same way, you can exclude all repos which start with `repo`:
@@ -358,6 +554,20 @@ platform: github
 server:
   domain: github.com
   protocol: https
+notification:
+  enabled: true
+  only_failures: false
+  ntfy:
+    topic: 'backup'
+    server: 'https://ntfy.sh' # Optional
+    username: 'akash' # Optional
+    password: 'password' # Optional
+    priority: 4 # Optional (1-5)
+    tags: ['backup'] # Optional
+  gotify:
+    url: 'http://localhost:2444'
+    app_token: 'your_app_token'
+    priority: 4 # Optional (1-5)
 ```
 
 ### Include Raw Git URLs
@@ -370,4 +580,18 @@ concurrency: 5
 retry:
   count: 3
   delay: 10 # in seconds
+notification:
+  enabled: true
+  only_failures: false
+  ntfy:
+    topic: 'backup'
+    server: 'https://ntfy.sh' # Optional
+    username: 'akash' # Optional
+    password: 'password' # Optional
+    priority: 4 # Optional (1-5)
+    tags: ['backup'] # Optional
+  gotify:
+    url: 'http://localhost:2444'
+    app_token: 'your_app_token'
+    priority: 4 # Optional (1-5)
 ```

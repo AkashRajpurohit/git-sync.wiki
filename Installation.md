@@ -2,37 +2,9 @@
 
 The simplest way is to install the pre-built binaries which are available for various platforms. You can download the latest release from the [Releases](https://github.com/AkashRajpurohit/git-sync/releases) page.
 
-## Using `go get`
-
-### Prerequisites
-
-- [Go](https://golang.org/doc/install) (version 1.22 or later)
-- [Git](https://git-scm.com/downloads)
-
-```bash
-go get github.com/AkashRajpurohit/git-sync
-```
-
-## Build from source
-
-```bash
-git clone https://github.com/AkashRajpurohit/git-sync.git
-cd git-sync
-go install
-go build
-```
-
 ## With Docker
 
-The docker images are available on GitHub package registry and can be found here: https://github.com/AkashRajpurohit/git-sync/pkgs/container/git-sync
-
-For finding the `PGID` and `PUID` values, you can use these commands:
-
-PGID: `$(id -g)`
-
-PUID: `$(id -u)`
-
-> For default user, it should normally be `1000` for both user id and group id.
+Apart from the pre-built binaries, the most preferred choice would be to use docker images which are available on GitHub package registry and can be found here: https://github.com/AkashRajpurohit/git-sync/pkgs/container/git-sync
 
 ```bash
 docker run \
@@ -63,6 +35,31 @@ services:
 docker-compose up -d
 ```
 
-> **NOTE:** If you are using docker, then it is best to use the [inbuilt cron functionality](https://github.com/AkashRajpurohit/git-sync/wiki/Setup-Periodic-Backups#using---cron-or-cron-option) and keep the service running in background and syncing up your repositories periodically.
+For finding the `PGID` and `PUID` values, you can use `$(id -g)` and `$(id -u)`. Most likely it will be `1000`.
+
+> [!NOTE]\
+If you are using docker, then it is best to use the [inbuilt cron functionality](https://github.com/AkashRajpurohit/git-sync/wiki/Setup-Periodic-Backups#using---cron-or-cron-option) and keep the service running in background and syncing up your repositories periodically.
 >
 > This means that you need to add `cron` option in your config.yaml file
+>
+> Here is how [your config file should look like](https://github.com/AkashRajpurohit/git-sync/wiki/Examples#run-the-git-sync-with-cron-ideal-situation-for-docker-users) for docker so that you can periodically keep syncing your repositories.
+
+## Using `go get`
+
+### Prerequisites
+
+- [Go](https://golang.org/doc/install) (version 1.22 or later)
+- [Git](https://git-scm.com/downloads)
+
+```bash
+go get github.com/AkashRajpurohit/git-sync
+```
+
+## Build from source
+
+```bash
+git clone https://github.com/AkashRajpurohit/git-sync.git
+cd git-sync
+go install
+go build
+```

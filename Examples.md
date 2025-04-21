@@ -195,7 +195,7 @@ notification:
 
 ## Example configurations for different use-cases
 
-### Run the git-sync with cron
+### Run the git-sync with cron (Ideal situation for Docker users)
 
 ```yaml
 username: your-github-username

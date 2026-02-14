@@ -13,6 +13,7 @@ exclude_orgs: []
 raw_git_urls: []
 backup_dir: /path/to/backup
 include_forks: false
+include_issues: false
 clone_type: bare
 concurrency: 5
 retry:
@@ -51,6 +52,7 @@ exclude_orgs: []
 raw_git_urls: []
 backup_dir: /path/to/backup
 include_forks: false
+include_issues: false
 clone_type: bare
 concurrency: 5
 retry:
@@ -89,6 +91,7 @@ exclude_orgs: []
 raw_git_urls: []
 backup_dir: /path/to/backup
 include_forks: false
+include_issues: false
 clone_type: bare
 concurrency: 5
 retry:
@@ -127,6 +130,7 @@ exclude_orgs: []
 raw_git_urls: []
 backup_dir: /path/to/backup
 include_forks: false
+include_issues: false
 clone_type: bare
 concurrency: 5
 retry:
@@ -166,6 +170,7 @@ exclude_orgs: []
 raw_git_urls: []
 backup_dir: /path/to/backup
 include_forks: false
+include_issues: false
 clone_type: bare
 concurrency: 5
 retry:
@@ -207,6 +212,7 @@ include_orgs: []
 exclude_orgs: []
 backup_dir: /path/to/backup
 include_forks: false
+include_issues: false
 clone_type: bare
 concurrency: 5
 retry:
@@ -245,6 +251,7 @@ include_orgs: []
 exclude_orgs: []
 backup_dir: /path/to/backup
 include_forks: true
+include_issues: false
 clone_type: bare
 concurrency: 5
 retry:
@@ -282,6 +289,7 @@ include_orgs: []
 exclude_orgs: []
 backup_dir: /path/to/backup
 include_forks: false
+include_issues: false
 clone_type: bare
 concurrency: 5
 retry:
@@ -319,6 +327,7 @@ include_orgs: []
 exclude_orgs: []
 backup_dir: /path/to/backup
 include_forks: false
+include_issues: false
 clone_type: bare
 concurrency: 5
 retry:
@@ -356,6 +365,7 @@ include_orgs: []
 exclude_orgs: []
 backup_dir: /path/to/backup
 include_forks: false
+include_issues: false
 clone_type: bare
 concurrency: 5
 retry:
@@ -393,6 +403,7 @@ include_orgs: []
 exclude_orgs: []
 backup_dir: /path/to/backup
 include_forks: false
+include_issues: false
 clone_type: bare
 concurrency: 5
 retry:
@@ -430,6 +441,7 @@ include_orgs: ["org1", "org2"]
 exclude_orgs: []
 backup_dir: /path/to/backup
 include_forks: false
+include_issues: false
 clone_type: bare
 concurrency: 5
 retry:
@@ -467,6 +479,7 @@ include_orgs: []
 exclude_orgs: ["org1", "org2"]
 backup_dir: /path/to/backup
 include_forks: false
+include_issues: false
 clone_type: bare
 concurrency: 5
 retry:
@@ -508,6 +521,7 @@ include_orgs: []
 exclude_orgs: []
 backup_dir: /path/to/backup
 include_forks: false
+include_issues: false
 clone_type: bare
 concurrency: 5
 retry:
@@ -545,6 +559,7 @@ include_orgs: []
 exclude_orgs: []
 backup_dir: /path/to/backup
 include_forks: false
+include_issues: false
 clone_type: bare
 concurrency: 5
 retry:

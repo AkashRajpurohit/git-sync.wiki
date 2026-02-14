@@ -8,6 +8,7 @@ Here's an example configuration file:
 # Repository settings
 include_forks: false # Include forked repositories
 include_wiki: true # Include wiki's
+include_issues: false # Include issues backup (GitHub & GitLab only)
 include_repos: [] # Include specific repositories
 exclude_repos: [] # Exclude specific repositories
 include_orgs: [] # Include repositories from specific organizations
@@ -44,6 +45,8 @@ notification:
     url: 'http://localhost:2444'
     app_token: 'your_app_token'
     priority: 4 # Optional (1-5)
+telemetry:
+  enabled: true # Set to false to opt out of anonymous telemetry
 ```
 
 | Field           | Description                                                                                                                                                                                                                                                         | Required                                                        |
@@ -53,7 +56,8 @@ notification:
 | `backup_dir`    | The directory where the repositories will be backed up.                                                                                                                                                                                                             | Yes  (For initial config, the suggested path is set to `~/git-backups`)                                |
 | `platform`      | The platform to use for syncing repositories. Currently, it supports `github`, `gitlab`, `bitbucket`, `gitea` or `forgejo`.                                                                                                                                                            | Yes (But you can skip this when passing `raw_git_urls`)                                        |
 | `include_wiki` | Include wiki in your backup process along with the code.                                                                                                                                                             | No (Default is `true`)                                         |
-| `include_forks` | If set to `true`, forks of the user's repositories will also be backed up. Default is `false`.                                                                                                                                                                      | No (Default is `false`)    
+| `include_forks` | If set to `true`, forks of the user's repositories will also be backed up. Default is `false`.                                                                                                                                                                      | No (Default is `false`)    |
+| `include_issues` | If set to `true`, issues will be backed up as JSON and Markdown files. Currently supported for GitHub and GitLab.                                                                                                                                                  | No (Default is `false`)    
 | `include_repos` | A list of repositories to include in the backup. If set then only these repositories will be backed up.                                                                                                                                                             | No (Default is `[]`)                                            |
 | `exclude_repos` | A list of repositories to exclude from the backup. If set then all repositories except these will be backed up.                                                                                                                                                     | No (Default is `[]`)                                            |
 | `include_orgs`  | A list of orgs to include in the backup. If set then repositories only from these organizations will be backed up                                                                                                                                                   | No (Default is `[]`)                                            |
@@ -66,6 +70,7 @@ notification:
 | `server`        | The server settings. This includes the `domain` and the `protocol` which is `http` or `https`. This is helpful if you are self hosting your git server.                                                                                                                                                                       | No |
 | `workspace`     | The workspace name.                                                                                                                                                                                                                                                 | Yes (only if the platform is `bitbucket`)                       |
 | `notification`     | Notification config, more details can be seen from the above sample configuration                                                                                                                                                                                                                                               | No                      |
+| `telemetry`     | Telemetry config. Set `enabled: false` to opt out. See [Telemetry](https://github.com/AkashRajpurohit/git-sync/wiki/Telemetry) for details.                                                                                                                                                                                                                                               | No (Default is `enabled: true`)                      |
 
 > '*' means that currently it is not required while we are before v1 release to maintain backward compatibility, but that can change after v1 release.
 

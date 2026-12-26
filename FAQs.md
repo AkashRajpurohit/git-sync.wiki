@@ -39,3 +39,31 @@ When `include_issues` is set to `true`, git-sync will backup all issues from you
 Not in releases newer than v0.21.0. Up to v0.21.0 the token was part of the URL that git cloned from, so it was written into the `config` file of every backed up repository and wiki. Newer releases hand the token to git through a credential helper instead, and the first sync after upgrading removes the token from the backups that already exist.
 
 If your backups were ever copied somewhere less trusted than the machine running `git-sync`, consider rotating the token after upgrading.
+
+## What happens when a branch is force-pushed or deleted upstream?
+
+Up to v0.21.0 the backup follows upstream exactly: after the next sync the old commits are gone from the backup too.
+
+Newer releases keep them. Before each update `git-sync` notes where every branch and tag points. If a branch or tag was deleted, or was moved to a commit that does not contain the old one, the old state is kept inside the backed up repository under `refs/git-sync/rescued/<time of the sync in UTC>/`. A deleted branch that had already been merged is not kept, because none of its commits were lost. The sync summary and the notification tell you how many branches or tags were kept.
+
+To see what was kept in a backup and bring it back:
+
+```bash
+# List everything that was rescued
+git --git-dir /path/to/backup/repo.git for-each-ref refs/git-sync/rescued
+
+# Give a rescued commit a branch name again, in a clone of the backup
+git clone /path/to/backup/repo.git restored && cd restored
+git fetch origin 'refs/git-sync/*:refs/git-sync/*'
+git branch recovered refs/git-sync/rescued/20261226T145757Z/heads/main
+```
+
+This is controlled by `rewrite_protection` in the [configuration](https://github.com/AkashRajpurohit/git-sync/wiki/Configuration). It is on by default and keeps rescued history forever; set `retention_days` to drop it after a while, or `enabled: false` to mirror upstream exactly as before. Some details:
+
+- It covers branches and tags. Other refs, such as GitHub's `refs/pull/*`, follow upstream.
+- `shallow` backups hold a single commit by design, so there is no history to keep.
+- `bare` and `mirror` backups need git 2.29 or newer for this. With an older git `git-sync` logs a warning and mirrors upstream as before.
+
+## I edited files inside a `full` backup and now the sync fails
+
+A `full` or `shallow` backup has a working tree, and in releases newer than v0.21.0 `git-sync` never overwrites uncommitted changes or untracked files in it. When an update would do so, the sync of that repository fails and tells you why. Commit your changes or discard them with `git reset --hard`, and the next sync continues. Commits you made in the backup are kept under `refs/git-sync/rescued/` when the branch is moved to its upstream state.

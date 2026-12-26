@@ -47,6 +47,9 @@ notification:
     priority: 4 # Optional (1-5)
 telemetry:
   enabled: true # Set to false to opt out of anonymous telemetry
+rewrite_protection:
+  enabled: true # Keep history that upstream force-pushed or deleted
+  retention_days: 0 # 0 keeps it forever
 ```
 
 | Field           | Description                                                                                                                                                                                                                                                         | Required                                                        |
@@ -72,6 +75,8 @@ telemetry:
 | `workspace`     | The workspace name.                                                                                                                                                                                                                                                 | Yes (only if the platform is `bitbucket`)                       |
 | `notification`     | Notification config, more details can be seen from the above sample configuration                                                                                                                                                                                                                                               | No                      |
 | `telemetry`     | Telemetry config. Set `enabled: false` to opt out. See [Telemetry](https://github.com/AkashRajpurohit/git-sync/wiki/Telemetry) for details.                                                                                                                                                                                                                                               | No (Default is `enabled: true`)                      |
+
+| `rewrite_protection`     | Keeps the commits that an upstream force-push, or a deleted branch or tag, would otherwise erase from the backup. `retention_days` deletes what was kept after that many days, `0` keeps it forever. See [the FAQ](https://github.com/AkashRajpurohit/git-sync/wiki/FAQs#what-happens-when-a-branch-is-force-pushed-or-deleted-upstream). Added after v0.21.0.                                                                                                                                                                                                                                               | No (Default is `enabled: true`, `retention_days: 0`)                      |
 
 > '*' means that currently it is not required while we are before v1 release to maintain backward compatibility, but that can change after v1 release.
 

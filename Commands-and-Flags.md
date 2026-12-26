@@ -26,6 +26,12 @@ To view the help message, run the following command:
 git-sync help
 ```
 
+### Exit status
+
+In releases newer than v0.21.0, `git-sync` exits with status `0` when every repository, wiki and issue backup succeeded and with status `1` when anything failed, when the list of repositories could not be read or when the configuration is invalid. This lets cron, systemd and CI notice a failed backup. Older releases always exit with `0`.
+
+When running with `--cron`, `git-sync` keeps running after a failed sync and reports the failure in its logs and notifications. A scheduled run is skipped while the previous one is still in progress.
+
 ## Flags
 
 ### Configuration File

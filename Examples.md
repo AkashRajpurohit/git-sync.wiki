@@ -159,10 +159,10 @@ notification:
 ### BitBucket
 
 ```yaml
-username: your-bitbucket-username
-tokens: [your-app-password]
-workspace: you-bitbucker-workspace
-include_wiki: true
+email: you@example.com # The email of your Atlassian account
+tokens: [your-api-token]
+workspace: your-bitbucket-workspace
+include_wiki: false
 include_repos: []
 exclude_repos: []
 include_orgs: []
@@ -196,7 +196,7 @@ notification:
     priority: 4 # Optional (1-5)
 ```
 
-> **NOTE:** For BitBucket you need to also add the `workspace` key which is not required for GitHub or GitLab
+> **NOTE:** For BitBucket you need to also add the `workspace` key which is not required for GitHub or GitLab. Bitbucket signs in with `email` and an API token instead of `username` and an app password, see [Generating Credentials](https://github.com/AkashRajpurohit/git-sync/wiki/Generating-Credentials#bitbucket). This needs a git-sync release newer than v0.21.0.
 
 ## Example configurations for different use-cases
 

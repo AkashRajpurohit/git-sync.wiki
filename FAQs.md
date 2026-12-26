@@ -33,3 +33,9 @@ More details can be found here: https://github.com/AkashRajpurohit/git-sync/wiki
 ## What does the issue backup feature do?
 
 When `include_issues` is set to `true`, git-sync will backup all issues from your repositories as JSON and Markdown files. Issues are saved to `<backup_dir>/<owner>/<repo>/issues/` with individual files per issue, preserving titles, descriptions, labels, comments, and metadata. An `index.json` is also maintained for quick lookups. This feature currently supports GitHub and GitLab.
+
+## Is my access token stored in the backups?
+
+Not in releases newer than v0.21.0. Up to v0.21.0 the token was part of the URL that git cloned from, so it was written into the `config` file of every backed up repository and wiki. Newer releases hand the token to git through a credential helper instead, and the first sync after upgrading removes the token from the backups that already exist.
+
+If your backups were ever copied somewhere less trusted than the machine running `git-sync`, consider rotating the token after upgrading.

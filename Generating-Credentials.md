@@ -14,10 +14,22 @@ For GitLab, your config username is your account's username and for token you ne
 
 ## Bitbucket
 
-For Bitbucket, you can find your account username here: https://bitbucket.org/account/settings/ and for token you need to generate an `app-password`. You can create them here: https://bitbucket.org/account/settings/app-passwords/
-Ensure you give it the necessary read permissions to be able to clone your private repositories as well. See example below
+Bitbucket no longer accepts app passwords. Use an Atlassian API token instead (needs a git-sync release newer than v0.21.0):
 
-<img width="686" alt="image" src="https://github.com/user-attachments/assets/471979cd-9ecf-4a51-ad58-3c2f9fe3c12e">
+1. Open https://id.atlassian.com/manage-profile/security/api-tokens and choose **Create API token with scopes**.
+2. Select **Bitbucket** as the app and give the token the `read:repository:bitbucket` scope, which covers listing and cloning your repositories. See [Atlassian's guide](https://support.atlassian.com/bitbucket-cloud/docs/using-api-tokens/) for the full list of scopes.
+3. Put the token in `tokens` and set `email` to the email address of your Atlassian account. `username` is not needed.
+
+```yaml
+platform: bitbucket
+email: you@example.com
+tokens: [your-api-token]
+workspace: your-bitbucket-workspace
+```
+
+API tokens expire after at most one year. When a token expires the sync fails and, if you have notifications set up, you are notified, so create a new token and update `tokens`.
+
+> **NOTE:** Atlassian removed Bitbucket wikis and the Bitbucket issue tracker on 20 August 2026, so `include_wiki` and `include_issues` have nothing to back up on Bitbucket. Wikis that git-sync backed up before that date stay in your backup directory.
 
 ## Gitea
 
